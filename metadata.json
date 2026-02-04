@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Games",
+  "description": "A futuristic gaming portal featuring high-performance mini-games and an AI-powered Game Master powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
